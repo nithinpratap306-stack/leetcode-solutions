@@ -11,6 +11,7 @@ public:
         return (max_close+1)/2;
     }
 };
+
 /*Time complexity: O(n), where n is the length of the string. Each character is pushed or popped from the stack at most once.
 
 Space complexity: O(n) in the worst case, due to the stack storing up to n opening brackets.*/

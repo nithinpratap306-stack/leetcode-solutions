@@ -2,7 +2,6 @@ class Solution {
 public:
     int waysToSplitArray(vector<int>& nums) {
         int n=nums.size();
-        // vector<long long>prefix(n+1,0);
         long long total=0;
         for(int i: nums) total+=i;
 

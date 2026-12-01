@@ -27,7 +27,6 @@ public:
             if(prev){
                 prev->next=scnd;
             }
-            
             //moving pointers 
             prev=curr;
             curr=nxtp;
